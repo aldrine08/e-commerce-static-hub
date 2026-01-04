@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gamers Hub – Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Tailwind CDN (for UI preview only) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="text-white">
+
+  <!-- BACKGROUND -->
+  <div class="min-h-screen bg-cover bg-center"
+       style="background-image: url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f');">
+
+    <!-- OVERLAY -->
+    <div class="bg-black bg-opacity-70 min-h-screen">
+
+      <!-- HEADER -->
+      <header class="p-6 flex justify-between items-center max-w-7xl mx-auto">
+        <h1 class="text-2xl font-bold">
+          Dashboard
+          <span class="block text-sm text-gray-300">
+            Welcome back, Demo User 🎮
+          </span>
+        </h1>
+
+        <a href="index.html"
+           class="text-sm bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 transition">
+          ← Back to Home
+        </a>
+      </header>
+
+      <!-- USER INFO -->
+      <div class="max-w-4xl mx-auto mt-8 bg-gray-900 rounded-lg shadow p-6">
+        <p><strong>Name:</strong> Demo User</p>
+        <p><strong>Email:</strong> demo@gamershub.com</p>
+        <p><strong>Role:</strong> Gamer</p>
+        <p class="mt-2 text-green-400">
+          You’re logged in successfully! Feel free to browse our devices below.
+        </p>
+      </div>
+
+      <!-- DEVICES -->
+      <div class="max-w-7xl mx-auto my-12 px-6">
+        <h2 class="text-3xl font-bold mb-6 text-center">Available Devices</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+          <!-- DEVICE CARD -->
+          <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d9"
+                 class="w-full h-48 object-cover" />
+            <div class="p-4">
+              <h3 class="text-xl font-semibold mb-2">PlayStation 5</h3>
+              <p class="mb-3">Price per day: <strong>$15</strong></p>
+              <button class="bg-blue-600 px-4 py-2 rounded hover:bg-blue-700 w-full">
+                Order Now
+              </button>
+            </div>
+          </div>
+
+          <!-- DEVICE CARD -->
+          <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+            <img src="https://images.unsplash.com/photo-1598550481165-b0f8a16c7d4f"
+                 class="w-full h-48 object-cover" />
+            <div class="p-4">
+              <h3 class="text-xl font-semibold mb-2">Gaming PC</h3>
+              <p class="mb-3">Price per day: <strong>$25</strong></p>
+              <button class="bg-blue-600 px-4 py-2 rounded hover:bg-blue-700 w-full">
+                Order Now
+              </button>
+            </div>
+          </div>
+
+          <!-- DEVICE CARD -->
+          <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+            <img src="https://images.unsplash.com/photo-1606813902914-3f00a5d1a7b4"
+                 class="w-full h-48 object-cover" />
+            <div class="p-4">
+              <h3 class="text-xl font-semibold mb-2">Xbox Series X</h3>
+              <p class="mb-3">Price per day: <strong>$18</strong></p>
+              <button class="bg-blue-600 px-4 py-2 rounded hover:bg-blue-700 w-full">
+                Order Now
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
