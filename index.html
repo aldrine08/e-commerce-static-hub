@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Gamers Hub</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
+
+  <!-- tsParticles -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: #0a0a0a;
+      color: #e5e7eb;
+    }
+
+    #tsparticles {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    #content {
+      position: relative;
+      z-index: 2;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ===== YOUR GAMERS HUB STYLES ===== */
+    #gamers-hub-welcome {
+      min-height: 80vh;
+      background: linear-gradient(120deg, #0f172a, #020617);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e5e7eb;
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+    }
+
+    #gamers-hub-welcome::before {
+      content: "";
+      position: absolute;
+      width: 120%;
+      height: 120%;
+      background:
+        radial-gradient(circle at top left, rgba(99,102,241,0.25), transparent 40%),
+        radial-gradient(circle at bottom right, rgba(14,165,233,0.2), transparent 45%);
+      animation: bgMove 18s ease-in-out infinite;
+    }
+
+    @keyframes bgMove {
+      0% { transform: translate(0,0); }
+      50% { transform: translate(-40px, 30px); }
+      100% { transform: translate(0,0); }
+    }
+
+    .hub-container {
+      position: relative;
+      z-index: 2;
+      max-width: 1000px;
+      width: 100%;
+      padding: 3rem;
+      background: rgba(255,255,255,0.04);
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+      text-align: center;
+      animation: fadeIn 1.2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hub-title {
+      font-size: 3rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #6366f1, #0ea5e9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hub-subtitle {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      color: #cbd5f5;
+    }
+
+    .hub-actions {
+      margin-top: 3rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .hub-btn {
+      padding: 0.8rem 1.6rem;
+      border-radius: 999px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+    }
+
+    .hub-btn-primary {
+      background: linear-gradient(90deg, #6366f1, #0ea5e9);
+      color: white;
+    }
+
+    .hub-btn-secondary {
+      background: transparent;
+      color: #e0e7ff;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="tsparticles"></div>
+
+  <div id="content">
+    <section id="gamers-hub-welcome">
+      <div class="hub-container">
+        <h1 class="hub-title">Gamers Hub</h1>
+        <p class="hub-subtitle">
+          Play • Connect • Compete<br />
+          All your gaming experiences in one platform
+        </p>
+
+        <div class="hub-actions">
+          <a href="dashboard.html" class="hub-btn hub-btn-primary">Enter Dashboard</a>
+          <button class="hub-btn hub-btn-secondary" onclick="alert('Login/Register coming soon')">
+            Login / Register
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    tsParticles.load("tsparticles", {
+      background: { color: "#020617" },
+      particles: {
+        number: { value: 60 },
+        color: { value: ["#6366f1", "#0ea5e9"] },
+        opacity: { value: 0.5 },
+        size: { value: 2 },
+        move: { enable: true, speed: 1 }
+      }
+    });
+  </script>
+
+</body>
+</html>
